@@ -1,20 +1,20 @@
 {
-  "name": "paymentsoslib",
-  "package": "paymentsoslib",
-  "version": "1.0.0",
-  "title": "مكتبة paymentsoslib — مكتبة paymentsoslib للغة APL للغة APL",
-  "description": "مكتبة paymentsoslib للغة APL. كلمات عربية للغة APL تلف حزمة paymentsoslib.",
-  "entry": "paymentsoslib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "paymentsoslib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "paymentsoslib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-paymentsoslib"
+ "name": "paymentsoslib",
+ "package": "paymentsoslib",
+ "version": "1.0.0",
+ "title": "مكتبة paymentsoslib للغة APL",
+ "description": "مكتبة paymentsoslib للغة APL. كلمات عربية للغة APL تلف حزمة paymentsoslib.",
+ "entry": "paymentsoslib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "paymentsoslib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "paymentsoslib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-paymentsoslib"
 }
