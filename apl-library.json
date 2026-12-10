@@ -3,7 +3,7 @@
  "package": "paymentsoslib",
  "version": "1.0.0",
  "title": "مكتبة paymentsoslib للغة APL",
- "description": "مكتبة paymentsoslib للغة APL. كلمات عربية للغة APL تلف حزمة paymentsoslib.",
+ "description": "إدارة المدفوعات والتقارير عبر PaymentsOS بأسماء عربية: الطلبات والتقارير.",
  "entry": "paymentsoslib_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
