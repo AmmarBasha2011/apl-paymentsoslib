@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة paymentsoslib للغة APL
 
 مكتبة paymentsoslib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `paymentsoslib`.
